@@ -1,0 +1,55 @@
+.offsale-container {
+  margin-top: 40px;
+  background-color: #74a3efd8;
+  border-radius: 40px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+  padding: 40px 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* قسمت بالا (عنوان + تایمر) */
+.offsale-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.offsale-title {
+  font-size: 48px;
+  font-weight: bold;
+  color: #111;
+  margin-bottom: 15px;
+}
+
+.offsale-title span {
+  color: #e92334;
+}
+
+/* بخش محصولات */
+.offsale-products {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: 30px;
+  flex-wrap: nowrap;
+  width: 100%;
+}
+
+.offsale-card {
+  flex: 1;
+  max-width: 280px;
+  display: flex;
+  justify-content: center;
+}
+
+@media (max-width: 992px) {
+  .offsale-products {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  .offsale-title {
+    font-size: 36px;
+  }
+}

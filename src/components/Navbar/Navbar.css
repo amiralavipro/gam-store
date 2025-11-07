@@ -1,0 +1,7 @@
+.active{
+  border-bottom: 4px solid #0a64f4;
+}
+
+.navbar{
+  box-shadow: rgba(0, 0, 0, 0.2) 0px 4px 12px;
+}

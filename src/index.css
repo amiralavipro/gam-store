@@ -1,0 +1,16 @@
+@font-face {
+  font-family: 'Yekan';
+  src: url(./assets/Fonts/Yekan.ttf);
+}
+
+@font-face {
+  font-family: 'LalezaR';
+  src: url(assets/Fonts/Lalezar.ttf);
+}
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Lalezar', 'Yekan';
+}

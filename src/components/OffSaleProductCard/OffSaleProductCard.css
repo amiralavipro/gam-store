@@ -1,0 +1,30 @@
+.card{
+  border-radius: 15px;
+  overflow: hidden;
+  border: none;
+  transition: all 1s ease ;
+}
+
+.card:hover{
+  box-shadow: rgba(0, 0, 0, 0.7) 0px 4px 12px;
+  border-radius: 25px;
+  transform: translateY(-10px);
+}
+
+.mainPrice{
+  text-decoration: line-through;
+}
+
+.cardLink img{
+  width: 25px;
+}
+
+.card .title{
+  direction: ltr;
+  color: #222222
+}
+
+#description{
+  direction: ltr;
+  color: #666666
+}

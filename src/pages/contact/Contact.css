@@ -1,0 +1,40 @@
+.contact-page {
+  background-color: #f8f9fa;
+}
+
+.contact-card {
+  background-color: #ffffff;
+  border-radius: 30px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.contact-card h5 {
+  margin-top: 15px;
+}
+
+.social-links a {
+  margin: 0 10px;
+  color: #333;
+  transition: color 0.3s;
+}
+
+.social-links a:hover {
+  color: #007bff;
+}
+
+.phoneNumber{
+  margin-bottom: 30px;
+}
+
+.address{
+  margin-bottom: 30px;
+}
+
+.shift{
+  margin-bottom: 30px;
+}
+
+.email{
+  margin-bottom: 30px;
+}

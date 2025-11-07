@@ -1,0 +1,29 @@
+.countdown-box {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+  direction: ltr;
+}
+
+.countdown-item {
+  background: #fff;
+  color: #222;
+  border-radius: 8px;
+  padding: 10px 14px;
+  text-align: center;
+  min-width: 70px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.countdown-item span {
+  display: block;
+  font-size: 22px;
+  font-weight: 700;
+  color: #fe4229ff;
+}
+
+.countdown-item small {
+  font-size: 12px;
+  color: #333;
+}

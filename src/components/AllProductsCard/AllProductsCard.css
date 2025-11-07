@@ -1,0 +1,40 @@
+.all-product-card {
+  transition: all 0.5s ease;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+}
+
+.all-product-card:hover {
+  transform: scale(1.04);
+  box-shadow: 0 20px 30px rgba(0,0,0,0.5);
+}
+
+.custom-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.custom-modal-content {
+  background: transparent;
+  border-radius: 8px;
+  padding: 0;
+  max-width: 90%;
+  max-height: 90%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-image {
+  max-width: 100%;
+  max-height: 90%;
+  object-fit: contain; 
+}

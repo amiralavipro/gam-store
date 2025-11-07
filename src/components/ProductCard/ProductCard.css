@@ -1,0 +1,53 @@
+.title{
+  font-size: 25px;
+}
+
+.img{
+  padding: 15px;
+  border-bottom: 1px solid rgba(163, 163, 163, 0.8);
+}
+
+.cards{
+  margin-bottom: 15px;
+  box-shadow: rgba(0, 0, 0, 0.3) 0px 4px 12px;
+  border-radius: 20px;
+  direction: ltr;
+  transition: all 1s ease ;
+  overflow: hidden;
+}
+
+.cards:hover{
+    box-shadow: rgba(0, 0, 0, 0.9) 0px 4px 12px;
+    border-radius: 30px;
+}
+
+.btn{
+  border: none;
+  width: 20%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto;
+  transition: all 1s ease ;
+  overflow: hidden;
+}
+
+.btn img{
+  width: 20px;
+}
+
+.card:hover .btn{
+  transition: all 2s ease ;
+  width: 100%;
+  border-radius: 40px;
+}
+
+.desc {
+  text-align: center;
+  font-size: 18px;
+  color: #5f5f5fed;
+  margin: 10px 0 5px 0;
+  line-height: 1.4;
+  min-height: 40px;
+  transition: all 0.3s ease;
+}
